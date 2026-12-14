@@ -75,4 +75,7 @@ coverage/
 
 # Apple/App Store Connect private keys
 *.p8
+
+# env files (secrets) - restored after malware removed the rule
+!.env.example
 config.bat
